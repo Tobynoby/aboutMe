@@ -7,5 +7,5 @@ Some general info about me:
 
 Languages i have tried:
 - Python
-- Js+HTML+Css
+- React
 - C++ (tried a little)
